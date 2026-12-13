@@ -1,0 +1,37 @@
+* {box-sizing: border-box}
+body {margin:0; font: 17px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif; color:#343434}
+main {margin:auto; max-width:1024px; padding:clamp(2.1rem,5vw,3.5rem) 1.3rem 4rem}
+.hero, h2 {text-align:center}
+h1, h2, p, figure {margin:0}
+h1 {font-size:clamp(2rem,4.7vw,3rem); line-height:1.13; letter-spacing:-.035em; text-wrap:balance}
+.publication-authors {margin-top:1.4rem; font-size:1.25rem; text-wrap:balance}
+.author-block {display:inline-block; white-space:nowrap}
+a {color:#0876bc; text-decoration:none}
+a:hover {text-decoration:underline}
+a:focus-visible {outline:3px solid #0085ce; outline-offset:4px}
+sup {font-size:.7em; line-height:0}
+.affiliations {display:flex; justify-content:center; gap:1.3rem; font-size:1.125rem; margin-top:.35rem}
+.publication-links {display:flex; flex-wrap:wrap; justify-content:center; gap:.45rem; margin:1.25rem auto 0}
+.button {display:inline-flex; align-items:center; gap:.47rem; border-radius:2rem; background:#343434; color:white; padding:.48em 1.1em; font-size:1rem}
+.button[aria-disabled=true] {color:#53575b; background:#eee}
+a.button:hover {background:#151515; text-decoration:none}
+svg {stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.is-sr-only {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+.teaser {margin:clamp(2rem,4.8vw,3.3rem) auto 0; max-width:880px}
+img {display:block; width:100%; height:auto}
+.abstract {max-width:756px; margin:2.5rem auto 0}
+h2 {font-size:2rem; letter-spacing:-.02em; line-height:1.25; margin-bottom:1.2rem}
+p {text-wrap:pretty}
+p + p {margin-top:.8em}
+@media(max-width:680px) {
+ h1 br {display:none}
+ h1 {font-size:clamp(1.55rem,7.2vw,2rem)}
+ .publication-authors {font-size:1.09rem}
+ .button {font-size:.93rem; padding:.5em .88em}
+ .abstract {margin-top:1.8rem}
+ body {font-size:1rem}
+}
+@media(max-width:370px) {
+ main {padding-inline:.75rem}
+ .button {font-size:.86rem}
+}
